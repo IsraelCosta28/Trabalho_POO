@@ -1,0 +1,15 @@
+# Arquivos compilados
+*.class
+bin/
+build-terminal/
+out/
+
+# Configurações locais do Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# Arquivos temporários
+*.log
+*.tmp
